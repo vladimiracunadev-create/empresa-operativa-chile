@@ -13,8 +13,8 @@ importers:
   .:
     dependencies:
       '@capacitor/android':
-        specifier: 7.6.10
-        version: 7.6.10(@capacitor/core@7.6.10)
+        specifier: 7.6.11
+        version: 7.6.11(@capacitor/core@7.6.10)
       '@capacitor/app':
         specifier: 7.1.2
         version: 7.1.2(@capacitor/core@7.6.10)
@@ -31,8 +31,8 @@ importers:
 
 packages:
 
-  '@capacitor/android@7.6.10':
-    resolution: {integrity: sha512-94DBImYZyDA9RnO5ks3MI/j6rRFs1uK5DR2ft/rBIsvsltDT4w1CSuM8U7vKmKEGRmAfP6vH/woJkBF69fZa4A==}
+  '@capacitor/android@7.6.11':
+    resolution: {integrity: sha512-ukNpc4yWUAn6p69kL6PbhtdyCc0bhA5+0RJ2P1wb+6HsBl0/p/YH3qI7bfjNLorSxPUm5eyqO80w/c4ylvkH6w==}
     peerDependencies:
       '@capacitor/core': ^7.6.0
 
@@ -401,7 +401,7 @@ packages:
 
 snapshots:
 
-  '@capacitor/android@7.6.10(@capacitor/core@7.6.10)':
+  '@capacitor/android@7.6.11(@capacitor/core@7.6.10)':
     dependencies:
       '@capacitor/core': 7.6.10
 
